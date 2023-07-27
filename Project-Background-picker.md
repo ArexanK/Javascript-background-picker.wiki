@@ -23,7 +23,7 @@
 </html>
 ```
 
-## Javascript
+## JavaScript
 
 ```js // These are eventListeners = listening to clicks below
 // document = is the page rendering of HTML & CSS
